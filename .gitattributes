@@ -1,0 +1,4 @@
+# Windows batch launchers must stay in CRLF line endings so cmd.exe parses them reliably.
+*.bat text eol=crlf
+*.png binary
+*.ico binary
